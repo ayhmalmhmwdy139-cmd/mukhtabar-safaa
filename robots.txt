@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ayhmalmhmwdy139-cmd.github.io/mukhtabar-safaa/sitemap.xml
